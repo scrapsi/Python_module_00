@@ -11,7 +11,7 @@
 # **************************************************************************** #
 
 def ft_plot_area():
-    lenght = int(input("Enter length: "))
+    length = int(input("Enter length: "))
     width = int(input("Enter width: "))
-    total = lenght + width
-    print(f"Plot area: {total}")
+    area = length * width
+    print(f"Plot area: {area}")

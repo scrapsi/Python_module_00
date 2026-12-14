@@ -1,22 +1,16 @@
 # **************************************************************************** #
 #                                                                              #
 #                                                         :::      ::::::::    #
-#    ft_count_harvest_recursive.py                      :+:      :+:    :+:    #
+#    ft_garden_name.py                                  :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
 #    By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2026/12/14 09:47:47 by baantoin          #+#    #+#              #
-#    Updated: 2026/12/14 09:47:48 by baantoin         ###   ########.fr        #
+#    Created: 2026/12/14 08:39:46 by baantoin          #+#    #+#              #
+#    Updated: 2026/12/14 09:04:03 by baantoin         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-def ft_count_harvest_recursive():
-    def count(day, end):
-        if (day > end):
-            print("Harvest time!")
-            return
-        print(f"Day {day}")
-        count(day + 1, end)
-
-    days = int(input("Days until harvest: "))
-    count(1, days)
+def ft_garden_name() -> None:
+    name = input("Enter garden name: ")
+    print("Garden:", name)
+    print("Status: Growing well!")

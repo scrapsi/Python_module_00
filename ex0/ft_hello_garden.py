@@ -1,18 +1,14 @@
 # **************************************************************************** #
 #                                                                              #
 #                                                         :::      ::::::::    #
-#    ft_water_reminder.py                               :+:      :+:    :+:    #
+#    ft_hello_garden.py                                 :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
 #    By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2026/12/14 09:17:57 by baantoin          #+#    #+#              #
-#    Updated: 2026/12/14 10:27:43 by baantoin         ###   ########.fr        #
+#    Created: 2026/12/14 08:38:55 by baantoin          #+#    #+#              #
+#    Updated: 2026/12/14 09:48:42 by baantoin         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-def ft_water_reminder():
-    days = int(input("Days since last watering: "))
-    if (days > 2):
-        print("Water the plants!")
-    else:
-        print("Plants are fine")
+def ft_hello_garden() -> None:
+    print("Hello, Garden Community!")

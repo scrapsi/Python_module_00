@@ -1,19 +1,18 @@
 # **************************************************************************** #
 #                                                                              #
 #                                                         :::      ::::::::    #
-#    ft_count_harvest_iterative.py                      :+:      :+:    :+:    #
+#    ft_plant_age.py                                    :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
 #    By: baantoin <baantoin@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2026/12/14 09:38:27 by baantoin          #+#    #+#              #
-#    Updated: 2026/12/14 09:38:30 by baantoin         ###   ########.fr        #
+#    Created: 2026/12/14 09:08:00 by baantoin          #+#    #+#              #
+#    Updated: 2026/12/14 09:51:20 by baantoin         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-def ft_count_harvest_iterative():
-    days = int(input("Days until harvest: "))
-    start = 1
-    while start <= days:
-        print(f"Day {start}")
-        start = start + 1
-    print("Harvest time!")
+def ft_plant_age() -> None:
+    days = int(input("Enter plant age in days: "))
+    if (days > 60):
+        print("Plant is ready to harvest!")
+    else:
+        print("Plant needs more time to grow.")
